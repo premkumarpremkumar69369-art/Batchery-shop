@@ -7,32 +7,18 @@
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
 </head>
 <style>
-    body{
-        background: #DD5E89;  /* fallback for old browsers */
-        background: -webkit-linear-gradient(to right, #F7BB97, #DD5E89);  /* Chrome 10-25, Safari 5.1-6 */
-        background: linear-gradient(to right, #F7BB97, #DD5E89); /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
-
-    }
     .navbar{
         background: #ee9ca7;
         background: -webkit-linear-gradient(to right, #ffdde1, #ee9ca7); 
         background: linear-gradient(to right, hsl(353, 82%, 46%), #ee9ca7); 
     }
-    .image-fluid{
-        width: 30px;
-        height: 30px;
-        border-radius: 50%;
-    }
+   
     .container{
         background: #ee9ca7;
         background: -webkit-linear-gradient(to right, #8f4a52, #ee9ca7); 
         background: linear-gradient(to right, #ffdde1, #ee9ca7);
         border-radius: 20px;
 
-    }
-    .image-meat{
-        width: 100%;
-        border-radius: 20px;
     }
     .footer-container{
         background: #ee9ca7;
@@ -43,12 +29,12 @@
 <body>
 <nav class="navbar navbar-expand-lg navbar-light bg-light">
   <div class="container-fluid">
-    <img src="logo.jpg" class="image-fluid ms-5" alt="image">
+    <img src="logo.jpg" class="image-fluid rounded-circle" style="width: 80px;height: 80px;" alt="image">
     <a class="navbar-brand fw-bold  fs-5" href="#">𝕄𝟚[𝕄𝔼𝔸𝕋 𝕄𝔸ℝ𝕂𝔼𝕋]</a>
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
       <span class="navbar-toggler-icon"></span>
     </button>
-    <div class="collapse navbar-collapse justify-content-end fw-bold fs-5" id="navbarSupportedContent">
+    <div class="collapse navbar-collapse justify-content-center fw-bold fs-5" id="navbarSupportedContent">
       <ul class="navbar-nav">
         <li class="nav-item">
           <a class="nav-link active" aria-current="page" href="index.html">Home</a>
@@ -69,32 +55,245 @@
     </div>
   </div>
 </nav>
-<section class="container mt-5 d-flex">
-    <div class="section-body ">
-        <div class="section-titles text-center mt-5">
-            <h3 class="section-headings fw-bold">FRESH . HYGIENIC . DELIVERED</h3>
-            <h1 class="section-title mt-5">Fresh and hygienic <span class="content text-info">Meats</span> are available to our shop.</h1>
-            <p class="section-text mt-5 fs-5">Choose from cleanly-cut meat selections buy our products.</p>
-        </div>
-        <div class="section-buttons text-center mt-5">
+<section class="container-fluid mt-5">
+    <div class="row justify-content-center d-flex align-items-center">
+        <div class="col-md-6 text-center mt-5">
+            <h3 class="fw-bold border border-dark">FRESH . HYGIENIC . DELIVERED</h3>
+            <h1 class="mt-3">Fresh and hygienic <span class="content text-info">Meats</span> are available to our shop.</h1>
+            <p class="mt-3 fs-5">Choose from cleanly-cut meat selections buy our products.</p>
+            <div class="mb-3">
+                <span class="badge rounded-pill border-dark border text-dark">♻️Chilled Packaging</span>
+                <span class="badge rounded-pill border-dark border text-dark">🫧Hygience First</span>
+                <span class="badge rounded-pill border-dark border text-dark">⛟Fast Dispatch</span>
+            </div>
             <a class="btn bg-danger rounded-pill" href="product.html">Browse Fresh Meats➡️</a>
             <a class="btn bg-danger rounded-pill" href="cart.html">🛒View Cart</a>
             <a class="btn bg-warning d-block mt-3" href="about.html">Explore Our pages</a>
         </div>
-    </div>
-    <div class="section">
-        <div class="section-image">
-            <img src="hero.jpg" class="image-meat ms-3" alt="image">
+        <div class="col-md-6 mt-1">
+            <img src="hero.jpg" class="image-fluid w-100 h-100" alt="image">
         </div>
     </div>
+    </div>
 </section>
-<footer class="footer-container  mt-5">
-    <div class="text-center">
-        <img src="logo.jpg" class="image-fluid ms-5" alt="image">
+<div class="container-fluid mt-5">
+    <div class="row justify-content-center">
+        <h1 class="text-center" style="font-size: 60px;font-weight: 900;font-family: 'Times New Roman', Times, serif;">SHOP BY OUR CATEGORY</h1>
+        <h1 class="text-start mt-5 mb-5 text-primary">MEAT TYPE[CHICKEN,MUTTON,VENTION & DUCK]</h1>
+        <div class="col-md-3 mt-3">
+            <div class="position-relative d-flex justify-content-start align-items-start start-0 overflow-hidden">
+                <img src="img1.jpg" class="image-fluid w-100 rounded-3" style="object-fit: cover;"  alt="image">
+                <div class="position-absolute p-2">
+                    <span class="badge rounded-pill bg-success text-light w-100 fs-3">BUY NOW</span>
+                </div>
+            </div>
+            <div class="text-center">
+                <h1 class="">CHICKEN</h1>
+                <p class="">Edible flesh and associated tissues derived from domesticated fowls.</p>
+            </div>
+        </div>
+        <div class="col-md-3 mt-3">
+            <div class="position-relative d-flex justify-content-start align-items-start start-0 overflow-hidden">
+                <img src="img2.jpg" class="image-fluid w-100 rounded-3" alt="image">
+                <div class="position-absolute p-2">
+                    <span class="badge rounded-pill bg-success text-light w-100 fs-3">BUY NOW</span>
+                </div>
+            </div>
+            <div class="text-center">
+                <h1 class="text-center">MUTTON</h1>
+                <p class="card-text">Mutton:A stronger-flavored, firmer red meat from older sheep.</p>
+            </div>
+        </div>
+        <div class="col-md-3 mt-3">
+            <div class="position-relative d-flex justify-content-start align-items-start start-0 overflow-hidden">
+                <img src="img4.jpg" class="image-fluid w-100 rounded-3" alt="image">
+                <div class="position-absolute p-2">
+                    <span class="badge rounded-pill bg-success text-light w-100 fs-3">BUY NOW</span>
+                </div>
+            </div>
+            <div class="card-headings text-center">
+                <h1 class="card-title">DUCK</h1>
+                <p class="card-text">Duck:The edible flesh of a domesticated or wild.</p>
+            </div>
+        </div>
+       
+         <div class="col-md-3 mt-3">
+            <div class="position-relative d-flex justify-content-start align-items-start start-0 overflow-hidden">
+                <img src="venison.jpg" class="image-fluid w-100 rounded-3" alt="image">
+                <div class="position-absolute p-2">
+                    <span class="badge rounded-pill bg-success text-light w-100 fs-3">BUY NOW</span>
+                </div>
+            </div>
+            <div class="text-center">
+                <h1 class="card-title">VENISON</h1>
+                <p class="card-text">Venison: Meat from deer.</p>
+            </div>
+        </div>
+    </div>
+    <div class="row justify-content-center">
+        <h1 class="text-start mt-5 mb-5 text-primary">SEA FOOD[FISH,PRAWN,CRAB & LOBSTER]</h1>
+        <div class="col-md-3 mt-3">
+            <div class="position-relative d-flex justify-content-start align-items-start start-0 overflow-hidden">
+                <img src="fish.jpg" class="image-fluid w-100 rounded-3" alt="image">
+                <div class="position-absolute p-2">
+                    <span class="badge rounded-pill bg-success text-light w-100 fs-3">BUY NOW</span>
+                </div>
+            </div>
+            <div class="text-center">
+                <h1 class="card-title">FISH</h1>
+                <p class="card-text">Fish:Cold-blooded aquatic vertebrates that typically have fins.</p>
+            </div>
+        </div>
+        <div class="col-md-3  mt-3">
+            <div class="position-relative d-flex justify-content-start align-items-start start-0 overflow-hidden">
+                <img src="prawn.jpg" class="image-fluid w-100 rounded-3" alt="image">
+                <div class="position-absolute p-2">
+                    <span class="badge rounded-pill bg-success text-light w-100 fs-3">BUY NOW</span>
+                </div>
+            </div>
+            <div class="card-headings text-center">
+                <h1 class="card-title">PRAWN</h1>
+                <p class="card-text">Prawn:Elongated, swimming decapod crustaceans that closely resembles</p>
+            </div>
+        </div>
+        <div class="col-md-3  mt-3">
+            <div class="position-relative d-flex justify-content-start align-items-start start-0 overflow-hidden">
+                <img src="crab.jpg" class="image-fluid w-100 rounded-3" alt="image">
+                <div class="position-absolute p-2">
+                    <span class="badge rounded-pill bg-success text-light w-100 fs-3">BUY NOW</span>
+                </div>
+            </div>
+            <div class="card-headings text-center">
+                <h1 class="card-title">CRAB</h1>
+                <p class="card-text">Crab:An edible is a type of shellfish with a hard, protective outer shell.</p>
+            </div>
+        </div>
+         <div class="col-md-3 mt-3">
+            <div class="position-relative d-flex justify-content-start align-items-start start-0 overflow-hidden">
+                <img src="venison.jpg" class="image-fluid w-100 rounded-3" alt="image">
+                 <div class="position-absolute p-2">
+                    <span class="badge rounded-pill bg-success text-light w-100 fs-3">BUY NOW</span>
+                </div>
+            </div>
+            <div class="text-center">
+                <h1 class="card-title">VENISON</h1>
+                <p class="card-text">Venison: Meat from deer.</p>
+            </div>
+        </div>
+    </div>
+    <div class="row justify-content-center">
+        <h1 class="text-start mt-5 text-primary mt-5 mb-5">RED MEAT[BEEF,PORK,VEAL & TURKEY]</h1>
+         <div class="col-md-3 mt-3">
+            <div class="position-relative d-flex justify-content-start align-items-start start-0 overflow-hidden">
+                <img src="img3.jpg" class="image-fluid w-100 rounded-3" alt="image">
+                <div class="position-absolute p-2">
+                    <span class="badge rounded-pill bg-success text-light w-100 fs-3">BUY NOW</span>
+                </div>
+            </div>
+            <div class="card-headings text-center">
+                <h1 class="card-title">BEEF</h1>
+                <p class="card-text">Beef: A primary red meat with rich marbling and high protein content.</p>
+            </div>
+        </div>
+        <div class="col-md-3 mt-3">
+            <div class="position-relative d-flex justify-content-start align-items-start start-0 overflow-hidden">
+                <img src="fork.jpg" class="image-fluid w-100 rounded-3" alt="image">
+                <div class="position-absolute p-2">
+                    <span class="badge rounded-pill bg-success text-light w-100 fs-3">BUY NOW</span>
+                </div>
+            </div>
+            <div class="card-headings text-center">
+                <h1 class="card-title">PORK</h1>
+                <p class="card-text">Pork: Meat from a domestic pig or swine.</p>
+            </div>
+        </div>
+        <div class="col-md-3 mt-3">
+            <div class="position-relative d-flex justify-content-start align-items-start start-0 overflow-hidden">
+                <img src="turkey.jpg" class="image-fluid w-100 rounded-3" alt="image">
+                <div class="position-absolute p-2">
+                    <span class="badge rounded-pill bg-success text-light w-100 fs-3">BUY NOW</span>
+                </div>
+            </div>
+            <div class="text-center">
+                <h1 class="card-title">TURKEY</h1>
+                <p class="card-text">Turkey:The edible flesh of a large domesticated bird native</p>
+            </div>
+        </div>
+        <div class="col-md-3 mt-3">
+            <div class="position-relative d-flex justify-content-start align-items-start start-0 overflow-hidden">
+                <img src="veal.jpg" class="image-fluid w-100  rounded-3" alt="image">
+                <div class="position-absolute p-2">
+                    <span class="badge rounded-pill bg-success text-light w-100 fs-3">BUY NOW</span>
+                </div>
+            </div>
+            <div class="text-center">
+                <h1 class="card-title">VEAL</h1>
+                <p class="card-text">Veal: Flesh from a young calf, typically 4 to 5 months old.</p>
+            </div>
+        </div>
+    </div>
+</div>
+<div class="accordion w-50 mb-5 m-auto mt-5" id="accordionExample">
+    <div class="accordion-item mb-3">
+        <h2 class="accordion-header" id="headingOne">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="false" aria-controls="collapseOne">How is pricing calculated?</button>
+        </h2>
+        <div id="collapseOne" class="accordion-collapse collapse" aria-labelledby="headingOne" data-bs-parent="#accordionExample">
+            <div class="accordion-body">
+                <strong>Our everyday laundry (Wash, Dry & Fold) is priced simply by the kilogram. Premium items like dry cleaning, suits, dresses, and heavy comforters are charged at a flat rate per individual item. Check our online pricing menu for an exact cost breakdown.
+            </div>
+        </div>
+    </div>
+    <div class="accordion-item  mb-3">
+        <h2 class="accordion-header" id="headingTwo">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">Do you offer pickup and delivery?</button>
+        </h2>
+        <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo" data-bs-parent="#accordionExample">
+            <div class="accordion-body">
+                <strong>Yes, we provide contactless pickup and delivery directly to your home or office. Simply select a convenient time slot through our website or mobile app. Delivery is completely free for orders that meet our minimum order value.
+            </div>
+        </div>
+    </div>
+    <div class="accordion-item  mb-3">
+        <h2 class="accordion-header" id="headingThree">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">Can I request specific detergents or preferences?</button>
+        </h2>
+        <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="headingThree" data-bs-parent="#accordionExample">
+            <div class="accordion-body">
+                <strong>We treat your wardrobe with the utmost care, but in the rare event of an issue, we have you covered. Please inspect your items upon delivery and contact our customer support team within 48 hours.
+            </div>
+        </div>
+    </div>
+    <div class="accordion-item  mb-3">
+        <h2 class="accordion-header" id="headingThree">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">What should I do if a garment is damaged or lost?</button>
+        </h2>
+        <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="headingThree" data-bs-parent="#accordionExample">
+            <div class="accordion-body">
+                <strong>Absolutely. You can customize your order by choosing eco-friendly, hypoallergenic, or unscented detergents. We also accommodate custom requests for fabric softeners, specific drying temperatures.
+            </div>
+        </div>
+    </div>
+    <div class="accordion-item  mb-3">
+        <h2 class="accordion-header" id="headingThree">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">What laundry services do you offer?</button>
+        </h2>
+        <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="headingThree" data-bs-parent="#accordionExample">
+            <div class="accordion-body">
+                <strong>We provide washing, drying, ironing, dry cleaning, stain removal and premium garment care services.
+            </div>
+        </div>
+    </div>
+    
+   
+</div>
+<footer class="container-fluid  mt-5">
+    <div class="col-md-12 text-center">
+        <img src="logo.jpg" class="image-fluid rounded-circle"  style="width: 100px;height: 100px;" alt="image">
         <h1 class="footer-headings">𝕄𝟚[𝕄𝔼𝔸𝕋 𝕄𝔸ℝ𝕂𝔼𝕋]</h1>
         <p class="footer-text">Fresh and hygiene meat website</p>
     </div>
-    <div class="footer-bottom">
+    <div class="col-md-12">
         <p class="footer-content text-center border-top">Copyright@meatmarket/All are reserved</p>
     </div>
 </footer>
